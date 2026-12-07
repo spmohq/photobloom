@@ -1,1 +1,1279 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PhotoBloom 30™ — Turn One Photo of Yourself Into 30 Fresh Facebook Fashion Posts!</title>
+  <link rel="icon" href="visstory.ico">
+  <meta name="description" content="Plan your next 30 Facebook fashion content ideas from just one photograph of yourself—with 30 distinct photo concepts, 30 matching Facebook captions, and 30 relevant hashtag sets, all in your preferred language for just ₹99." />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Playfair Display (Editorial Serif) & Plus Jakarta Sans (Clean Modern Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            plum: {
+              950: '#2A0736',
+              900: '#4A1259',
+              800: '#631778',
+              700: '#7B1FA2',
+              600: '#9C27B0',
+            },
+            magenta: {
+              600: '#C2185B',
+              500: '#E91E63',
+              100: '#FCE4EC',
+              50: '#FFF0F5',
+            },
+            gold: {
+              500: '#D4AF37',
+              400: '#F4C44E',
+              300: '#F9DC8B',
+              100: '#FEF7E0',
+            },
+            blush: {
+              50: '#FDF8FC',
+              100: '#F8EFF7',
+              200: '#F0DFEE',
+            },
+            emerald: {
+              600: '#0D8A4E',
+              500: '#0F9D58',
+              400: '#10B981',
+              50: '#ECFDF5',
+            }
+          },
+          boxShadow: {
+            'editorial': '0 20px 50px -12px rgba(74, 18, 89, 0.14)',
+            'box-float': '0 28px 60px -10px rgba(42, 7, 54, 0.45)',
+            'gold-glow': '0 10px 30px -5px rgba(244, 196, 78, 0.35)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom Editorial & Luxury Touches */
+    body {
+      background-color: #FDF8FC;
+      color: #231429;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    .hero-gradient {
+      background: radial-gradient(circle at 80% 25%, #8E1B6A 0%, #5B136B 45%, #340A42 100%);
+    }
+
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #F9DC8B 0%, #F4C44E 50%, #D4AF37 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .gold-border-gradient {
+      position: relative;
+      background: #FFFFFF;
+      border-radius: 1.5rem;
+    }
+    .gold-border-gradient::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 1.5rem;
+      padding: 2px;
+      background: linear-gradient(135deg, #F4C44E, #C2185B, #7B1FA2);
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(0.6deg); }
+    }
+
+    .animate-float-box {
+      animation: floatSlow 6s ease-in-out infinite;
+    }
+
+    .tab-active {
+      background: linear-gradient(135deg, #4A1259 0%, #C2185B 100%);
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px -4px rgba(194, 24, 91, 0.35);
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FDF8FC;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C79ED1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #7B1FA2;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-magenta-600 selection:text-white">
+
+  <!-- Top Announcement Ribbon -->
+  <div class="bg-plum-950 text-gold-300 text-xs sm:text-sm py-2.5 px-4 text-center border-b border-white/10 tracking-wide">
+    <span class="inline-flex items-center justify-center gap-2 font-medium">
+      <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+      <span>Special Creator Offer: Get the complete <strong>PhotoBloom 30™</strong> collection for just <strong class="text-white underline decoration-gold-400">₹99</strong></span>
+    </span>
+  </div>
+
+  <!-- Minimal Luxury Header -->
+  <header class="sticky top-0 z-40 bg-plum-900/95 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5 group">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-magenta-500 to-plum-700 border border-gold-400/50 flex items-center justify-center shadow-md">
+          <svg class="w-5 h-5 text-gold-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
+            <circle cx="12" cy="13" r="3" />
+          </svg>
+        </div>
+        <div class="flex items-baseline">
+          <span class="font-serif italic font-bold text-xl sm:text-2xl text-white tracking-tight">PhotoBloom</span>
+          <span class="ml-1.5 px-2 py-0.5 text-xs font-extrabold rounded-md bg-gradient-to-r from-magenta-500 to-magenta-600 text-white shadow-sm">30™</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-white/85">
+        <a href="#whats-inside" class="hover:text-gold-300 transition">What's Inside</a>
+        <a href="#lookbook" class="hover:text-gold-300 transition">Style Preview</a>
+        <a href="#how-it-works" class="hover:text-gold-300 transition">How It Works</a>
+        <a href="#who-is-it-for" class="hover:text-gold-300 transition">Who It's For</a>
+      </nav>
+
+      <a href="https://spm.graphy.com/products/PhotoBloom-30-30-Facebook-Fashion-Content-Ideas-6b171044ad86795b652f9813" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-xs sm:text-sm px-4 sm:px-5 py-2.5 rounded-full shadow-lg shadow-emerald-950/30 transition transform hover:-translate-y-0.5">
+        <span>Get It Now — ₹99</span>
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- 1. HERO SECTION -->
+  <section id="hero" class="hero-gradient relative overflow-hidden pt-12 pb-20 sm:pt-16 sm:pb-24 lg:py-24 text-white">
+    <!-- Subtle Decorative Ambient Glows -->
+    <div class="absolute top-0 left-1/4 w-96 h-96 bg-magenta-500/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-0 right-10 w-80 h-80 bg-gold-400/15 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        
+        <!-- Left Column: Hero Sales Letter Copy -->
+        <div class="lg:col-span-7 text-center lg:text-left">
+          <!-- Green Offer Badge -->
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-500/20 border border-emerald-400/50 text-emerald-300 text-xs sm:text-sm font-bold mb-6 shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            Get the complete package for just ₹99
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-tight mb-4">
+            <span class="italic">PhotoBloom</span> <span class="gold-gradient-text">30™</span>
+          </h1>
+
+          <h2 class="font-serif text-2xl sm:text-3xl lg:text-[2.15rem] font-semibold text-gold-300 leading-snug mb-6">
+            Turn One Photo of Yourself Into 30 Fresh Facebook Fashion Posts!
+          </h2>
+
+          <p class="text-base sm:text-lg text-white/90 leading-relaxed mb-7 font-medium">
+            <strong class="text-white">Stop wondering what photo to create, what caption to write, and which hashtags to use next. Plan your next 30 Facebook fashion content ideas from just one photograph of yourself—with 30 distinct photo concepts, 30 matching Facebook captions, and 30 relevant hashtag sets, all in your preferred language.</strong>
+          </p>
+
+          <!-- Target Audience Callout Box -->
+          <div class="bg-white/10 backdrop-blur-md border border-gold-400/30 rounded-2xl p-4 sm:p-5 mb-8 text-left">
+            <div class="flex items-start gap-3">
+              <div class="mt-0.5 w-8 h-8 rounded-full bg-gold-400/20 text-gold-300 flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              </div>
+              <p class="text-sm sm:text-base text-blush-100 leading-relaxed">
+                For Indian women who create fashion content on <strong class="text-gold-300 font-semibold">Facebook Professional Mode</strong> and want fresh, attractive content ideas without starting from scratch every time.
+              </p>
+            </div>
+          </div>
+
+          <!-- Primary Hero CTA -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+            <a href="https://spm.graphy.com/products/PhotoBloom-30-30-Facebook-Fashion-Content-Ideas-6b171044ad86795b652f9813" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-base sm:text-lg px-8 py-4 rounded-2xl shadow-xl shadow-emerald-950/40 transition transform hover:-translate-y-0.5">
+              <span>GET PHOTO BLOOM 30™ — ₹99</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+            <a href="#lookbook" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl border border-white/25 hover:bg-white/10 text-white font-semibold text-sm sm:text-base transition">
+              <span>Explore Sample Looks</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Uploaded 3D Product Box Mockup -->
+        <div class="lg:col-span-5 flex flex-col items-center justify-center">
+          <div class="relative max-w-[350px] sm:max-w-[400px] w-full mx-auto">
+            <!-- Soft radial pedestal glow behind box -->
+            <div class="absolute inset-4 bg-gradient-to-tr from-gold-400/35 via-magenta-500/30 to-purple-400/35 rounded-full blur-2xl"></div>
+            
+            <!-- Primary Uploaded Product Box Image -->
+            <img 
+              id="hero-product-box-img"
+              src="PhotoBloom 30 Fashion Content Box.png" 
+              alt="PhotoBloom 30™ Product Box" 
+              class="relative z-10 w-full h-auto object-contain rounded-2xl animate-float-box drop-shadow-[0_25px_35px_rgba(25,4,34,0.65)]"
+              onerror="handleBoxImageError('hero-product-box-img', 'hero-product-box-fallback')"
+            />
+
+            <!-- High-Craft 3D Product Box Safeguard (Only shown if local PNG cannot load in sandboxed preview) -->
+            <div id="hero-product-box-fallback" class="hidden relative z-10 w-full mx-auto animate-float-box">
+              <div class="relative flex rounded-2xl overflow-hidden shadow-[0_28px_60px_rgba(25,4,34,0.75)] border border-gold-400/50 bg-gradient-to-b from-[#6B157A] via-[#891B7E] to-[#E293C8]">
+                <!-- Left 3D Spine -->
+                <div class="w-11 sm:w-12 bg-gradient-to-b from-[#3E094B] via-[#540D63] to-[#7A186F] border-r border-gold-400/40 flex flex-col items-center justify-between py-5 px-1 shrink-0">
+                  <svg class="w-5 h-5 text-gold-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><circle cx="12" cy="13" r="3"/></svg>
+                  <div class="[writing-mode:vertical-rl] rotate-180 font-serif italic font-bold text-white tracking-wider text-sm flex items-center gap-1">
+                    <span>PhotoBloom</span>
+                    <span class="px-1.5 py-0.5 rounded bg-magenta-500 text-white not-italic font-sans text-xs font-extrabold">30™</span>
+                  </div>
+                  <div class="w-full h-1.5 bg-gradient-to-r from-gold-400 to-gold-300 rounded-full"></div>
+                </div>
+                <!-- Front Face -->
+                <div class="flex-1 p-5 sm:p-6 flex flex-col items-center text-center relative">
+                  <!-- Camera Icon -->
+                  <svg class="w-8 h-8 text-gold-300/90 mb-1" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><circle cx="12" cy="13" r="3"/></svg>
+                  <!-- Title -->
+                  <div class="flex items-center justify-center gap-1.5 mb-2">
+                    <span class="font-serif italic font-bold text-2xl sm:text-3xl text-white drop-shadow">PhotoBloom</span>
+                    <span class="px-2.5 py-0.5 rounded-lg bg-gradient-to-r from-[#E91E63] to-[#C2185B] text-white font-extrabold text-xl sm:text-2xl shadow-md">30™</span>
+                  </div>
+                  <!-- Brush Subtitle Ribbon -->
+                  <div class="w-full bg-blush-50/95 rounded-xl py-2 px-3 mb-4 shadow-md border border-gold-300/50">
+                    <p class="text-[11px] font-bold text-plum-950 leading-tight">Turn One Photo of Yourself Into</p>
+                    <p class="text-xs sm:text-sm font-extrabold text-magenta-600 leading-tight">30 Fresh Facebook Fashion Posts!</p>
+                  </div>
+                  <!-- Center Hero Portrait & Polaroid Collage -->
+                  <div class="relative w-full my-1 flex items-center justify-center">
+                    <div class="w-32 h-36 sm:w-36 sm:h-40 rounded-2xl overflow-hidden border-2 border-gold-300 shadow-xl relative z-10">
+                      <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=500&q=80" alt="Indian Fashion Creator" class="w-full h-full object-cover object-top" />
+                    </div>
+                    <!-- Floating Polaroid Mini Cards -->
+                    <div class="w-14 h-16 bg-white p-1 rounded-md shadow-md -rotate-12 absolute left-1 top-1 border border-slate-200 overflow-hidden">
+                      <img src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=200&q=75" alt="Look 1" class="w-full h-full object-cover object-top" />
+                    </div>
+                    <div class="w-14 h-16 bg-white p-1 rounded-md shadow-md rotate-12 absolute right-1 top-1 border border-slate-200 overflow-hidden">
+                      <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=200&q=75" alt="Look 2" class="w-full h-full object-cover object-top" />
+                    </div>
+                    <!-- Facebook Badge -->
+                    <div class="w-7 h-7 rounded-full bg-[#1877F2] text-white font-extrabold text-base flex items-center justify-center border-2 border-white shadow-md absolute -top-2 right-0 z-20">f</div>
+                  </div>
+                  <!-- Gold Wave Divider & 3 Pillars Strip -->
+                  <div class="w-full mt-3 pt-3 border-t-2 border-gold-400 grid grid-cols-3 gap-1.5 text-plum-950">
+                    <div class="bg-white/80 rounded-lg p-1.5">
+                      <div class="font-extrabold text-sm text-plum-900">30</div>
+                      <div class="text-[9px] font-bold leading-tight">Distinct Photo Concepts</div>
+                    </div>
+                    <div class="bg-white/80 rounded-lg p-1.5">
+                      <div class="font-extrabold text-sm text-magenta-600">30</div>
+                      <div class="text-[9px] font-bold leading-tight">Matching Captions</div>
+                    </div>
+                    <div class="bg-white/80 rounded-lg p-1.5">
+                      <div class="font-extrabold text-sm text-plum-900">30</div>
+                      <div class="text-[9px] font-bold leading-tight">Selected Hashtag Sets</div>
+                    </div>
+                  </div>
+                  <!-- Bottom Brush Footer -->
+                  <div class="w-full mt-3 bg-plum-950 text-white rounded-xl py-2 px-2.5 text-[10px] font-bold leading-snug">
+                    Plan Your Next 30 Facebook Fashion Content Ideas From <span class="text-gold-300">Just One Photograph!</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Mini Pill Badges -->
+            <div class="mt-5 flex flex-wrap items-center justify-center gap-2 relative z-10">
+              <span class="px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm border border-white/20 text-xs font-semibold text-white">📸 30 Photo Concepts</span>
+              <span class="px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm border border-white/20 text-xs font-semibold text-white">✍️ 30 Captions</span>
+              <span class="px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm border border-white/20 text-xs font-semibold text-white">#️⃣ 30 Hashtag Sets</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. PROBLEM AGITATION SECTION -->
+  <section class="py-16 sm:py-24 px-4 sm:px-6 bg-blush-50">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-10">
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-magenta-600 mb-3">The Creator's Daily Dilemma</span>
+        <h2 class="font-serif text-3xl sm:text-4xl lg:text-[2.6rem] font-bold text-plum-900 leading-tight">
+          You love creating fashion content. But what will you post next?
+        </h2>
+      </div>
+
+      <div class="space-y-5 text-base sm:text-lg text-slate-700 leading-relaxed">
+        <p>You enjoy sharing beautiful photographs of yourself on Facebook.</p>
+        <p>One day, it's an elegant saree look. Another day, perhaps a stylish kurti, a modern outfit, or a beautiful lifestyle portrait.</p>
+        <p>You love experimenting with different looks. You want your Facebook profile to feel fresh, attractive, and interesting.</p>
+        <p class="font-semibold text-plum-900">But there's one recurring problem.</p>
+        <p>Every time you want to publish something new, you find yourself asking:</p>
+      </div>
+
+      <!-- 5 Bulleted Questions Card -->
+      <div class="my-8 bg-white rounded-3xl p-6 sm:p-8 shadow-editorial border border-blush-200">
+        <ul class="space-y-4">
+          <li class="flex items-start gap-3.5">
+            <span class="w-6 h-6 rounded-full bg-magenta-100 text-magenta-600 flex items-center justify-center shrink-0 mt-0.5 font-bold text-sm">?</span>
+            <span class="text-base sm:text-lg font-medium text-plum-950">What new look should I try?</span>
+          </li>
+          <li class="flex items-start gap-3.5">
+            <span class="w-6 h-6 rounded-full bg-magenta-100 text-magenta-600 flex items-center justify-center shrink-0 mt-0.5 font-bold text-sm">?</span>
+            <span class="text-base sm:text-lg font-medium text-plum-950">What kind of photograph would look different?</span>
+          </li>
+          <li class="flex items-start gap-3.5">
+            <span class="w-6 h-6 rounded-full bg-magenta-100 text-magenta-600 flex items-center justify-center shrink-0 mt-0.5 font-bold text-sm">?</span>
+            <span class="text-base sm:text-lg font-medium text-plum-950">Which outfit, pose, or background should I explore?</span>
+          </li>
+          <li class="flex items-start gap-3.5">
+            <span class="w-6 h-6 rounded-full bg-magenta-100 text-magenta-600 flex items-center justify-center shrink-0 mt-0.5 font-bold text-sm">?</span>
+            <span class="text-base sm:text-lg font-medium text-plum-950">What should I write as the caption?</span>
+          </li>
+          <li class="flex items-start gap-3.5">
+            <span class="w-6 h-6 rounded-full bg-magenta-100 text-magenta-600 flex items-center justify-center shrink-0 mt-0.5 font-bold text-sm">?</span>
+            <span class="text-base sm:text-lg font-medium text-plum-950">Which hashtags should I use?</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="space-y-5 text-base sm:text-lg text-slate-700 leading-relaxed">
+        <p>You might have plenty of enthusiasm for creating content. But coming up with fresh ideas again and again takes effort.</p>
+        <p>Sometimes you end up posting another photograph that looks much like the last one.</p>
+        <p>Sometimes you have a beautiful photo idea but can't think of a suitable caption.</p>
+        <p>And sometimes you spend more time deciding what to post than actually creating something.</p>
+      </div>
+
+      <!-- Highlighted Core Insight Callout -->
+      <div class="mt-9 p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-plum-900 to-magenta-600 text-white shadow-lg">
+        <p class="font-serif text-xl sm:text-2xl font-bold leading-snug text-center">
+          “You don't necessarily need more photographs. You need more ideas for what your next posts could look like.”
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SOLUTION TRANSITION -->
+  <section class="py-16 sm:py-20 px-4 sm:px-6 bg-white border-y border-blush-200">
+    <div class="max-w-3xl mx-auto text-center">
+      <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-plum-700 mb-3">A Smarter Way To Create</span>
+      <h2 class="font-serif text-3xl sm:text-4xl lg:text-[2.6rem] font-bold text-plum-900 leading-tight mb-8">
+        What if one photograph could give you 30 different content ideas?
+      </h2>
+
+      <div class="space-y-5 text-base sm:text-lg text-slate-700 leading-relaxed text-left sm:text-center">
+        <p>Imagine having 30 different fashion and lifestyle photo concepts based on one photograph of yourself.</p>
+        <p class="font-semibold text-plum-900 text-lg sm:text-xl">Not just 30 random suggestions.</p>
+        <p>Thirty distinct creative directions, each with its own matching Facebook caption and hashtag set.</p>
+        <p>You could explore traditional fashion, contemporary outfits, different poses, beautiful locations, lifestyle settings, and a variety of photography styles.</p>
+        <p>And you wouldn't have to start every post from a blank page.</p>
+        <p class="pt-2 text-lg sm:text-xl font-bold text-magenta-600">
+          That's exactly what PhotoBloom 30™ is designed to help you do.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. INTRODUCING PHOTOBLOOM 30™ (THE 3 PILLARS) -->
+  <section id="whats-inside" class="py-16 sm:py-24 px-4 sm:px-6 bg-blush-100/70">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-plum-900 text-gold-300 text-xs font-bold uppercase tracking-wider mb-4">
+          Complete 3-In-1 Content System
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-plum-900 mb-4">
+          Introducing PhotoBloom 30™
+        </h2>
+        <p class="text-lg sm:text-xl font-bold text-plum-800 mb-3">
+          Your simple way to plan your next 30 Facebook fashion content ideas from just one photograph of yourself.
+        </p>
+        <p class="text-base sm:text-lg text-slate-700">
+          PhotoBloom 30™ brings three essential parts of Facebook content creation together in one practical package.
+        </p>
+      </div>
+
+      <!-- 3 Pillars Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 mb-12">
+        <!-- Pillar 1 -->
+        <div class="bg-white rounded-3xl p-7 shadow-editorial border border-blush-200 flex flex-col">
+          <div class="flex items-center gap-4 mb-5">
+            <div class="w-20 h-24 rounded-2xl overflow-hidden shrink-0 border-2 border-gold-400/50 shadow-md bg-plum-900">
+              <img 
+                src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=300&q=80" 
+                alt="30 Distinct Photo Concepts" 
+                class="w-full h-full object-cover object-top"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="hidden w-full h-full bg-gradient-to-br from-plum-900 to-magenta-600 items-center justify-center text-gold-300 font-serif font-bold text-xl">30</div>
+            </div>
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-magenta-600">Part 01</span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-plum-900 leading-snug">
+                1. 30 Distinct Photo Concepts
+              </h3>
+            </div>
+          </div>
+          <p class="text-slate-600 leading-relaxed text-sm sm:text-base flex-1">
+            Explore 30 different fashion and lifestyle visual ideas based on your own photograph. Try different outfits, poses, expressions, backgrounds, locations, and photography styles.
+          </p>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="bg-white rounded-3xl p-7 shadow-editorial border border-blush-200 flex flex-col">
+          <div class="flex items-center gap-4 mb-5">
+            <div class="w-20 h-24 rounded-2xl overflow-hidden shrink-0 border-2 border-gold-400/50 shadow-md bg-plum-900">
+              <img 
+                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80" 
+                alt="30 Matching Facebook Captions" 
+                class="w-full h-full object-cover object-top"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="hidden w-full h-full bg-gradient-to-br from-magenta-600 to-plum-900 items-center justify-center text-gold-300 font-serif font-bold text-xl">30</div>
+            </div>
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-magenta-600">Part 02</span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-plum-900 leading-snug">
+                2. 30 Matching Facebook Captions
+              </h3>
+            </div>
+          </div>
+          <p class="text-slate-600 leading-relaxed text-sm sm:text-base flex-1">
+            Every photo concept comes with its own matching caption, so you have relevant words to accompany each visual idea.
+          </p>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="bg-white rounded-3xl p-7 shadow-editorial border border-blush-200 flex flex-col">
+          <div class="flex items-center gap-4 mb-5">
+            <div class="w-20 h-24 rounded-2xl overflow-hidden shrink-0 border-2 border-gold-400/50 shadow-md bg-plum-900">
+              <img 
+                src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?auto=format&fit=crop&w=300&q=80" 
+                alt="30 Carefully Selected Hashtag Sets" 
+                class="w-full h-full object-cover object-top"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="hidden w-full h-full bg-gradient-to-br from-plum-800 to-plum-950 items-center justify-center text-gold-300 font-serif font-bold text-xl">#30</div>
+            </div>
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-magenta-600">Part 03</span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-plum-900 leading-snug">
+                3. 30 Carefully Selected Hashtag Sets
+              </h3>
+            </div>
+          </div>
+          <p class="text-slate-600 leading-relaxed text-sm sm:text-base flex-1">
+            Each content idea includes a relevant hashtag set to accompany its corresponding photograph and caption.
+          </p>
+        </div>
+      </div>
+
+      <!-- Summary Box -->
+      <div class="bg-white rounded-3xl p-6 sm:p-9 border border-gold-400/50 shadow-md max-w-3xl mx-auto">
+        <p class="font-bold text-plum-900 text-lg sm:text-xl mb-4">
+          That's 30 complete content idea packages:
+        </p>
+        <ul class="space-y-3 mb-5">
+          <li class="flex items-center gap-3 text-slate-800 font-medium text-base sm:text-lg">
+            <svg class="w-5 h-5 text-emerald-500 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            <span>30 distinct photo concepts.</span>
+          </li>
+          <li class="flex items-center gap-3 text-slate-800 font-medium text-base sm:text-lg">
+            <svg class="w-5 h-5 text-emerald-500 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            <span>30 matching Facebook captions.</span>
+          </li>
+          <li class="flex items-center gap-3 text-slate-800 font-medium text-base sm:text-lg">
+            <svg class="w-5 h-5 text-emerald-500 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            <span>30 relevant hashtag sets.</span>
+          </li>
+        </ul>
+        <p class="text-slate-600 text-sm sm:text-base border-t border-blush-200 pt-4">
+          Everything is built around your own original photograph and prepared in your preferred supported language.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. CREATIVE DIRECTIONS SHOWCASE (2x2 GRID + INTERACTIVE SAMPLE PREVIEW) -->
+  <section id="lookbook" class="py-16 sm:py-24 px-4 sm:px-6 bg-white">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-magenta-600 mb-3">Creative Transformation</span>
+        <h2 class="font-serif text-3xl sm:text-4xl lg:text-[2.6rem] font-bold text-plum-900 leading-tight mb-4">
+          See how one photograph can inspire so many different looks
+        </h2>
+        <p class="text-base sm:text-lg text-slate-700 mb-2">
+          Imagine uploading a photograph of yourself wearing a simple black top and jeans.
+        </p>
+        <p class="text-base sm:text-lg font-medium text-plum-900">
+          You could explore different creative directions such as:
+        </p>
+      </div>
+
+      <!-- 2x2 Visual Style Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8 mb-12">
+        
+        <!-- Card 1: Traditional elegance -->
+        <div onclick="selectSampleLook('traditional')" class="cursor-pointer group rounded-3xl overflow-hidden bg-blush-50 border border-blush-200 shadow-editorial transition hover:-translate-y-1">
+          <div class="relative aspect-[4/5] overflow-hidden bg-gradient-to-br from-plum-900 via-magenta-600 to-plum-950">
+            <img 
+              src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80" 
+              alt="Traditional elegance — Indian woman in red silk saree" 
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="hidden w-full h-full flex-col items-center justify-center p-6 text-center text-white">
+              <span class="font-serif italic text-3xl text-gold-300 mb-2">Traditional Elegance</span>
+              <span class="text-sm text-white/80">Graceful Saree Editorial Look</span>
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-t from-plum-950/80 via-transparent to-transparent pointer-events-none"></div>
+            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-plum-950/75 backdrop-blur-md text-gold-300 text-xs font-bold border border-gold-400/30">
+              Look Direction #01
+            </span>
+            <button type="button" class="absolute bottom-4 right-4 px-3.5 py-1.5 rounded-full bg-white/95 text-plum-900 text-xs font-bold shadow-md group-hover:bg-gold-400 transition">
+              Preview Concept & Caption →
+            </button>
+          </div>
+          <div class="p-6">
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-plum-900 mb-1">Traditional elegance</h3>
+            <p class="text-slate-600 text-sm sm:text-base">Graceful saree styling and a classic setting.</p>
+          </div>
+        </div>
+
+        <!-- Card 2: Contemporary ethnic -->
+        <div onclick="selectSampleLook('contemporary')" class="cursor-pointer group rounded-3xl overflow-hidden bg-blush-50 border border-blush-200 shadow-editorial transition hover:-translate-y-1">
+          <div class="relative aspect-[4/5] overflow-hidden bg-gradient-to-br from-magenta-600 via-plum-800 to-plum-950">
+            <img 
+              src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=800&q=80" 
+              alt="Contemporary ethnic — Indian woman in modern ethnic attire" 
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="hidden w-full h-full flex-col items-center justify-center p-6 text-center text-white">
+              <span class="font-serif italic text-3xl text-gold-300 mb-2">Contemporary Ethnic</span>
+              <span class="text-sm text-white/80">Modern Ethnic Kurti & Stylish Location</span>
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-t from-plum-950/80 via-transparent to-transparent pointer-events-none"></div>
+            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-plum-950/75 backdrop-blur-md text-gold-300 text-xs font-bold border border-gold-400/30">
+              Look Direction #08
+            </span>
+            <button type="button" class="absolute bottom-4 right-4 px-3.5 py-1.5 rounded-full bg-white/95 text-plum-900 text-xs font-bold shadow-md group-hover:bg-gold-400 transition">
+              Preview Concept & Caption →
+            </button>
+          </div>
+          <div class="p-6">
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-plum-900 mb-1">Contemporary ethnic</h3>
+            <p class="text-slate-600 text-sm sm:text-base">Modern ethnic wear and a stylish location.</p>
+          </div>
+        </div>
+
+        <!-- Card 3: Café lifestyle -->
+        <div onclick="selectSampleLook('cafe')" class="cursor-pointer group rounded-3xl overflow-hidden bg-blush-50 border border-blush-200 shadow-editorial transition hover:-translate-y-1">
+          <div class="relative aspect-[4/5] overflow-hidden bg-gradient-to-br from-plum-800 via-plum-900 to-magenta-600">
+            <img 
+              src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80" 
+              alt="Café lifestyle — Indian woman in relaxed chic outfit" 
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="hidden w-full h-full flex-col items-center justify-center p-6 text-center text-white">
+              <span class="font-serif italic text-3xl text-gold-300 mb-2">Café Lifestyle</span>
+              <span class="text-sm text-white/80">Relaxed Fashion Look in a Café Setting</span>
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-t from-plum-950/80 via-transparent to-transparent pointer-events-none"></div>
+            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-plum-950/75 backdrop-blur-md text-gold-300 text-xs font-bold border border-gold-400/30">
+              Look Direction #15
+            </span>
+            <button type="button" class="absolute bottom-4 right-4 px-3.5 py-1.5 rounded-full bg-white/95 text-plum-900 text-xs font-bold shadow-md group-hover:bg-gold-400 transition">
+              Preview Concept & Caption →
+            </button>
+          </div>
+          <div class="p-6">
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-plum-900 mb-1">Café lifestyle</h3>
+            <p class="text-slate-600 text-sm sm:text-base">A relaxed fashion look in a café setting.</p>
+          </div>
+        </div>
+
+        <!-- Card 4: Outdoor portrait -->
+        <div onclick="selectSampleLook('outdoor')" class="cursor-pointer group rounded-3xl overflow-hidden bg-blush-50 border border-blush-200 shadow-editorial transition hover:-translate-y-1">
+          <div class="relative aspect-[4/5] overflow-hidden bg-gradient-to-br from-plum-950 via-plum-800 to-magenta-600">
+            <img 
+              src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?auto=format&fit=crop&w=800&q=80" 
+              alt="Outdoor portrait — Indian woman natural lighting outdoor fashion look" 
+              class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="hidden w-full h-full flex-col items-center justify-center p-6 text-center text-white">
+              <span class="font-serif italic text-3xl text-gold-300 mb-2">Outdoor Portrait</span>
+              <span class="text-sm text-white/80">Natural Lighting & Fresh Outdoor Atmosphere</span>
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-t from-plum-950/80 via-transparent to-transparent pointer-events-none"></div>
+            <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-plum-950/75 backdrop-blur-md text-gold-300 text-xs font-bold border border-gold-400/30">
+              Look Direction #24
+            </span>
+            <button type="button" class="absolute bottom-4 right-4 px-3.5 py-1.5 rounded-full bg-white/95 text-plum-900 text-xs font-bold shadow-md group-hover:bg-gold-400 transition">
+              Preview Concept & Caption →
+            </button>
+          </div>
+          <div class="p-6">
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-plum-900 mb-1">Outdoor portrait</h3>
+            <p class="text-slate-600 text-sm sm:text-base">Natural lighting and a fresh outdoor atmosphere.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Interactive Sample Package Explorer -->
+      <div id="sample-explorer" class="bg-blush-50 rounded-3xl p-6 sm:p-8 border border-plum-700/20 shadow-inner mb-10">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-blush-200">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-magenta-600">Interactive Sneak Peek</span>
+            <h4 class="font-serif text-xl sm:text-2xl font-bold text-plum-900">See How Each Content Package Is Structured</h4>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-look-btn="traditional" onclick="selectSampleLook('traditional')" class="tab-active px-3.5 py-2 rounded-xl text-xs font-bold transition">Traditional</button>
+            <button type="button" data-look-btn="contemporary" onclick="selectSampleLook('contemporary')" class="bg-white text-plum-900 hover:bg-blush-200 px-3.5 py-2 rounded-xl text-xs font-bold transition">Contemporary</button>
+            <button type="button" data-look-btn="cafe" onclick="selectSampleLook('cafe')" class="bg-white text-plum-900 hover:bg-blush-200 px-3.5 py-2 rounded-xl text-xs font-bold transition">Café</button>
+            <button type="button" data-look-btn="outdoor" onclick="selectSampleLook('outdoor')" class="bg-white text-plum-900 hover:bg-blush-200 px-3.5 py-2 rounded-xl text-xs font-bold transition">Outdoor</button>
+          </div>
+        </div>
+
+        <div id="sample-content-display" class="grid grid-cols-1 lg:grid-cols-3 gap-5 pt-6">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+
+      <!-- Closing Copy of Showcase Section -->
+      <div class="text-center max-w-2xl mx-auto space-y-3 text-base sm:text-lg text-slate-700">
+        <p>And that's only a few examples of the creative variety you can explore.</p>
+        <p class="font-semibold text-plum-900">Each of your 30 concepts comes with its own matching Facebook caption and hashtag set.</p>
+        <p>Instead of repeatedly posting similar-looking photographs, you'll have more creative directions to choose from.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. IDENTITY PRESERVATION SECTION -->
+  <section class="py-16 sm:py-24 px-4 sm:px-6 bg-plum-950 text-white relative overflow-hidden">
+    <div class="absolute right-0 top-0 w-96 h-96 bg-magenta-600/15 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="max-w-4xl mx-auto relative z-10">
+      <div class="text-center mb-10">
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-gold-300 mb-3">Authentic Identity First</span>
+        <h2 class="font-serif text-3xl sm:text-4xl lg:text-[2.6rem] font-bold leading-tight">
+          Your face. Your style. Your creative possibilities.
+        </h2>
+      </div>
+
+      <div class="space-y-5 text-base sm:text-lg text-white/90 leading-relaxed max-w-3xl mx-auto">
+        <p>There's something important about creating fashion photographs of yourself.</p>
+        <p>You want to experiment with different outfits, poses, locations, and styles.</p>
+        <p class="text-gold-300 font-semibold text-lg sm:text-xl">
+          But you still want the person in the resulting image to look like you.
+        </p>
+        <p>
+          PhotoBloom 30™ uses your original uploaded photograph as the identity reference for the different concepts. Preserving your recognizable facial identity is a priority while the visual presentation changes.
+        </p>
+        <p>
+          You can explore new outfits, settings, poses, lighting, and photography styles without deliberately replacing yourself with an unrelated person.
+        </p>
+
+        <!-- Transparent Note Box -->
+        <div class="mt-8 p-5 sm:p-6 rounded-2xl bg-white/10 border border-white/15 text-sm sm:text-base text-blush-100">
+          <div class="flex items-start gap-3">
+            <svg class="w-5 h-5 text-gold-300 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <p>
+              Image-generation tools can vary in how accurately they preserve facial identity, so exact reproduction cannot be guaranteed. For best results, use your original photograph as the reference when creating each new image.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. LANGUAGE & CUSTOMIZATION SECTION -->
+  <section class="py-16 sm:py-24 px-4 sm:px-6 bg-blush-50">
+    <div class="max-w-5xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        
+        <div class="lg:col-span-7 space-y-5 text-base sm:text-lg text-slate-700 leading-relaxed">
+          <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-magenta-600">Multilingual & Personalized</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-plum-900 leading-tight">
+            Create content in the language you're comfortable with
+          </h2>
+          <p>Why should language become an obstacle to creating Facebook content?</p>
+          <p>With PhotoBloom 30™, you can choose your preferred supported language.</p>
+          <p class="font-semibold text-plum-900">
+            You can select Bengali, Hindi, English, or another supported Indian or international language.
+          </p>
+          <p>Your photo concepts, captions, and hashtags can be prepared in that language.</p>
+          <p>You can also add your own special instructions to guide the creative direction.</p>
+          <p class="font-medium text-plum-900">For example, you might prefer:</p>
+
+          <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+            <li class="flex items-center gap-2.5 bg-white px-4 py-3 rounded-xl border border-blush-200 text-plum-950 font-medium text-sm sm:text-base">
+              <span class="w-2 h-2 rounded-full bg-magenta-600"></span>
+              Traditional saree styles.
+            </li>
+            <li class="flex items-center gap-2.5 bg-white px-4 py-3 rounded-xl border border-blush-200 text-plum-950 font-medium text-sm sm:text-base">
+              <span class="w-2 h-2 rounded-full bg-magenta-600"></span>
+              Elegant ethnic fashion.
+            </li>
+            <li class="flex items-center gap-2.5 bg-white px-4 py-3 rounded-xl border border-blush-200 text-plum-950 font-medium text-sm sm:text-base">
+              <span class="w-2 h-2 rounded-full bg-magenta-600"></span>
+              Modern western outfits.
+            </li>
+            <li class="flex items-center gap-2.5 bg-white px-4 py-3 rounded-xl border border-blush-200 text-plum-950 font-medium text-sm sm:text-base">
+              <span class="w-2 h-2 rounded-full bg-magenta-600"></span>
+              Particular colour preferences.
+            </li>
+            <li class="flex items-center gap-2.5 bg-white px-4 py-3 rounded-xl border border-blush-200 text-plum-950 font-medium text-sm sm:text-base sm:col-span-2">
+              <span class="w-2 h-2 rounded-full bg-magenta-600"></span>
+              Specific locations or photography moods.
+            </li>
+          </ul>
+
+          <p class="pt-2 font-medium text-plum-800">Your preferences can help shape the content ideas.</p>
+        </div>
+
+        <!-- Interactive Language Caption Preview Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-editorial border border-blush-200">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-bold uppercase tracking-wider text-plum-700">Caption Language Switcher</span>
+              <span class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-600 text-xs font-bold">Live Example</span>
+            </div>
+
+            <div class="grid grid-cols-3 gap-2 mb-5">
+              <button type="button" onclick="switchLangPreview('en')" id="lang-btn-en" class="tab-active py-2 px-3 rounded-xl text-xs font-bold transition">English</button>
+              <button type="button" onclick="switchLangPreview('bn')" id="lang-btn-bn" class="bg-blush-100 text-plum-900 hover:bg-blush-200 py-2 px-3 rounded-xl text-xs font-bold transition">বাংলা (Bengali)</button>
+              <button type="button" onclick="switchLangPreview('hi')" id="lang-btn-hi" class="bg-blush-100 text-plum-900 hover:bg-blush-200 py-2 px-3 rounded-xl text-xs font-bold transition">हिन्दी (Hindi)</button>
+            </div>
+
+            <div id="lang-preview-box" class="bg-blush-50 rounded-2xl p-5 border border-blush-200 space-y-3">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. HOW DOES IT WORK? (6-STEP PROCESS) -->
+  <section id="how-it-works" class="py-16 sm:py-24 px-4 sm:px-6 bg-white border-t border-blush-200">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-magenta-600 mb-3">Simple 6-Step Workflow</span>
+        <h2 class="font-serif text-3xl sm:text-4xl lg:text-[2.6rem] font-bold text-plum-900 mb-3">
+          How does it work?
+        </h2>
+        <p class="text-base sm:text-lg text-slate-700">
+          You don't need to plan 30 different content ideas yourself. Here's how you use PhotoBloom 30™:
+        </p>
+      </div>
+
+      <!-- 6 Step Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-10">
+        <!-- Step 1 -->
+        <div class="bg-blush-50 rounded-3xl p-6 sm:p-7 border border-blush-200 relative">
+          <div class="w-10 h-10 rounded-xl bg-plum-900 text-gold-300 font-serif font-bold text-lg flex items-center justify-center mb-4">1</div>
+          <h3 class="font-bold text-plum-950 text-lg mb-2">Step 1 — Upload your photograph</h3>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            Choose a clear photograph of yourself to use as the original reference.
+          </p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="bg-blush-50 rounded-3xl p-6 sm:p-7 border border-blush-200 relative">
+          <div class="w-10 h-10 rounded-xl bg-plum-900 text-gold-300 font-serif font-bold text-lg flex items-center justify-center mb-4">2</div>
+          <h3 class="font-bold text-plum-950 text-lg mb-2">Step 2 — Select your language</h3>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            Choose the language in which you'd like your content ideas, captions, and hashtags.
+          </p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="bg-blush-50 rounded-3xl p-6 sm:p-7 border border-blush-200 relative">
+          <div class="w-10 h-10 rounded-xl bg-plum-900 text-gold-300 font-serif font-bold text-lg flex items-center justify-center mb-4">3</div>
+          <h3 class="font-bold text-plum-950 text-lg mb-2">Step 3 — Add your preferences</h3>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            Tell it about your preferred fashion styles, outfits, colours, locations, or other creative directions. This step is optional.
+          </p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="bg-blush-50 rounded-3xl p-6 sm:p-7 border border-blush-200 relative">
+          <div class="w-10 h-10 rounded-xl bg-magenta-600 text-white font-serif font-bold text-lg flex items-center justify-center mb-4">4</div>
+          <h3 class="font-bold text-plum-950 text-lg mb-2">Step 4 — Get your 30 content packages</h3>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            Receive 30 different photo concepts, each with its matching Facebook caption and hashtag set.
+          </p>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="bg-blush-50 rounded-3xl p-6 sm:p-7 border border-blush-200 relative">
+          <div class="w-10 h-10 rounded-xl bg-magenta-600 text-white font-serif font-bold text-lg flex items-center justify-center mb-4">5</div>
+          <h3 class="font-bold text-plum-950 text-lg mb-2">Step 5 — Create the photographs</h3>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            Use the image-creation instructions with a compatible image-generation tool. Attach your original photograph as the reference when creating each image.
+          </p>
+        </div>
+
+        <!-- Step 6 -->
+        <div class="bg-blush-50 rounded-3xl p-6 sm:p-7 border border-blush-200 relative">
+          <div class="w-10 h-10 rounded-xl bg-emerald-500 text-white font-serif font-bold text-lg flex items-center justify-center mb-4">6</div>
+          <h3 class="font-bold text-plum-950 text-lg mb-2">Step 6 — Review and publish</h3>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            Choose the concepts you like, review the generated photographs, personalise your captions if necessary, and publish when you're happy with the content.
+          </p>
+        </div>
+      </div>
+
+      <!-- Important Clarification Note -->
+      <div class="max-w-3xl mx-auto bg-gold-100/70 border border-gold-400/60 rounded-2xl p-5 sm:p-6 text-slate-800 text-sm sm:text-base">
+        <p>
+          <strong>Please note:</strong> PhotoBloom 30™ provides the creative concepts and accompanying Facebook content. It doesn't automatically deliver 30 finished image files. You'll need a compatible image-generation tool to create the photographs.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9 & 10. WHO IS PHOTOBLOOM 30™ FOR? & WHY GET ALL THREE PARTS TOGETHER? -->
+  <section id="who-is-it-for" class="py-16 sm:py-24 px-4 sm:px-6 bg-blush-100/60">
+    <div class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      
+      <!-- Left: Who Is PhotoBloom 30™ For? -->
+      <div class="lg:col-span-7 bg-white rounded-3xl p-7 sm:p-10 shadow-editorial border border-blush-200">
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-magenta-600 mb-2">Made For Creators Like You</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-plum-900 mb-4">
+          Who is PhotoBloom 30™ for?
+        </h2>
+        <p class="text-slate-700 text-base sm:text-lg mb-6">
+          PhotoBloom 30™ is especially useful if:
+        </p>
+
+        <ul class="space-y-4 mb-7">
+          <li class="flex items-start gap-3">
+            <svg class="w-5 h-5 text-emerald-500 shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            <span class="text-slate-800 text-base">You're an Indian woman who regularly shares fashion photographs on Facebook.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <svg class="w-5 h-5 text-emerald-500 shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            <span class="text-slate-800 text-base">You use Facebook Professional Mode or want to develop your presence as a fashion creator.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <svg class="w-5 h-5 text-emerald-500 shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            <span class="text-slate-800 text-base">You enjoy sarees, ethnic wear, modern outfits, or lifestyle photography.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <svg class="w-5 h-5 text-emerald-500 shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            <span class="text-slate-800 text-base">You like experimenting with AI-generated fashion portraits.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <svg class="w-5 h-5 text-emerald-500 shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            <span class="text-slate-800 text-base">You want more variety in the photographs you create using your own reference image.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <svg class="w-5 h-5 text-emerald-500 shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            <span class="text-slate-800 text-base">You sometimes struggle to find suitable captions and hashtags.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <svg class="w-5 h-5 text-emerald-500 shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            <span class="text-slate-800 text-base">You prefer creating content in Bengali, Hindi, English, or another supported language.</span>
+          </li>
+        </ul>
+
+        <p class="text-slate-700 font-medium border-t border-blush-200 pt-5">
+          If you enjoy creating and sharing fashion photographs but repeatedly struggle with what to post next, PhotoBloom 30™ was designed with your situation in mind.
+        </p>
+      </div>
+
+      <!-- Right: Why Get All Three Parts Together? -->
+      <div class="lg:col-span-5 bg-gradient-to-br from-plum-900 to-plum-950 text-white rounded-3xl p-7 sm:p-9 shadow-editorial">
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-gold-300 mb-2">Connected Content System</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold mb-5 leading-snug">
+          Why get all three parts together?
+        </h2>
+
+        <div class="space-y-4 text-white/90 text-base leading-relaxed">
+          <p>You could search for photo ideas separately.</p>
+          <p>You could think of captions on your own.</p>
+          <p>You could search for hashtags every time you prepare a post.</p>
+          <p>But that means solving the same three content problems repeatedly—and trying to make sure all three parts fit together.</p>
+          <p class="text-gold-300 font-semibold">PhotoBloom 30™ brings them into one connected collection.</p>
+          <p>For every photo concept, you have its matching caption and hashtag set.</p>
+          <p>You get a more organised starting point for planning your Facebook content, instead of collecting unrelated suggestions from different places.</p>
+        </div>
+
+        <div class="mt-7 pt-6 border-t border-white/15">
+          <p class="text-xs uppercase tracking-wider text-gold-300 font-bold mb-2">The real value is simple:</p>
+          <p class="font-serif text-lg sm:text-xl font-bold text-white leading-snug">
+            You can plan 30 different Facebook fashion content ideas without having to invent every idea, caption, and hashtag separately.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 11. PRICING & OFFER BOX SECTION -->
+  <section id="offer-box" class="py-16 sm:py-24 px-4 sm:px-6 bg-white">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-10">
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-emerald-600 mb-2">Instant Access Collection</span>
+        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-plum-900">
+          Get PhotoBloom 30™ for just ₹99!
+        </h2>
+      </div>
+
+      <!-- Luxury Gold-Bordered Offer Card -->
+      <div class="gold-border-gradient p-6 sm:p-10 lg:p-12 shadow-editorial">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+          
+          <!-- Product Box Visual on Left -->
+          <div class="md:col-span-5 flex flex-col items-center">
+            <img 
+              id="offer-product-box-img"
+              src="PhotoBloom 30 Fashion Content Box.png" 
+              alt="PhotoBloom 30™ Product Box" 
+              class="w-60 sm:w-72 h-auto object-contain rounded-xl drop-shadow-[0_18px_28px_rgba(74,18,89,0.28)]"
+              onerror="handleBoxImageError('offer-product-box-img', 'offer-product-box-fallback')"
+            />
+
+            <!-- High-Craft 3D Product Box Safeguard for Offer Section -->
+            <div id="offer-product-box-fallback" class="hidden w-60 sm:w-64 mx-auto">
+              <div class="relative flex rounded-2xl overflow-hidden shadow-xl border border-gold-400/60 bg-gradient-to-b from-[#6B157A] via-[#891B7E] to-[#E293C8]">
+                <div class="w-8 bg-gradient-to-b from-[#3E094B] to-[#7A186F] border-r border-gold-400/40 flex flex-col items-center justify-between py-4 px-0.5 shrink-0">
+                  <div class="[writing-mode:vertical-rl] rotate-180 font-serif italic font-bold text-white text-xs tracking-wider">PhotoBloom 30™</div>
+                </div>
+                <div class="flex-1 p-4 flex flex-col items-center text-center">
+                  <div class="flex items-center justify-center gap-1 mb-1.5">
+                    <span class="font-serif italic font-bold text-xl text-white">PhotoBloom</span>
+                    <span class="px-1.5 py-0.5 rounded bg-magenta-500 text-white font-extrabold text-base">30™</span>
+                  </div>
+                  <div class="w-full bg-white/95 rounded-lg py-1.5 px-2 mb-3 text-[10px] font-extrabold text-magenta-600 leading-tight">
+                    30 Fresh Facebook Fashion Posts!
+                  </div>
+                  <div class="w-24 h-28 rounded-xl overflow-hidden border-2 border-gold-300 shadow-md mb-3">
+                    <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=400&q=80" alt="PhotoBloom 30 Model" class="w-full h-full object-cover object-top" />
+                  </div>
+                  <div class="w-full bg-plum-950 text-gold-300 rounded-lg py-1.5 px-2 text-[9px] font-bold">
+                    30 Concepts • 30 Captions • 30 Hashtags
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Offer Breakdown on Right -->
+          <div class="md:col-span-7">
+            <div class="flex flex-wrap items-baseline justify-between gap-2 pb-5 border-b border-blush-200">
+              <div>
+                <h3 class="font-serif text-2xl sm:text-3xl font-bold text-plum-900">PhotoBloom 30™</h3>
+                <p class="text-sm text-slate-500 font-medium">Your 30-content fashion collection</p>
+              </div>
+              <div class="text-right">
+                <div class="text-3xl sm:text-4xl font-extrabold text-emerald-500 tabular-nums">₹99</div>
+                <span class="text-xs font-semibold text-slate-500 uppercase tracking-wide">One-time purchase</span>
+              </div>
+            </div>
+
+            <div class="py-6">
+              <p class="font-bold text-plum-950 text-base mb-4">Here's what you receive:</p>
+              <ul class="space-y-3.5">
+                <li class="flex items-center gap-3">
+                  <svg class="w-5 h-5 text-emerald-500 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                  <span class="text-slate-800 font-medium">30 Distinct Photo Concepts</span>
+                </li>
+                <li class="flex items-center gap-3">
+                  <svg class="w-5 h-5 text-emerald-500 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                  <span class="text-slate-800 font-medium">30 Matching Facebook Captions</span>
+                </li>
+                <li class="flex items-center gap-3">
+                  <svg class="w-5 h-5 text-emerald-500 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                  <span class="text-slate-800 font-medium">30 Carefully Selected Hashtag Sets</span>
+                </li>
+                <li class="flex items-center gap-3">
+                  <svg class="w-5 h-5 text-emerald-500 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                  <span class="text-slate-800 font-medium">Preferred supported language</span>
+                </li>
+                <li class="flex items-center gap-3">
+                  <svg class="w-5 h-5 text-emerald-500 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                  <span class="text-slate-800 font-medium">Option to add your own creative preferences</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="flex items-center justify-between py-4 border-t border-blush-200">
+              <span class="font-bold text-plum-950 text-lg">Your price</span>
+              <span class="text-3xl font-extrabold text-emerald-500 tabular-nums">₹99</span>
+            </div>
+
+            <p class="text-xs text-slate-500 mb-5 leading-relaxed">
+              Compatible image-generation access may be required separately. Finished photographs are not included.
+            </p>
+
+            <a 
+              href="https://spm.graphy.com/products/PhotoBloom-30-30-Facebook-Fashion-Content-Ideas-6b171044ad86795b652f9813" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              class="w-full py-4 px-6 rounded-2xl bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-base sm:text-lg shadow-xl shadow-emerald-600/25 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2"
+            >
+              <span>GET PHOTO BLOOM 30™ — ₹99</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12. FINAL CLOSING SECTION -->
+  <section class="py-16 sm:py-24 px-4 sm:px-6 bg-blush-50 border-t border-blush-200 text-center">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-serif text-3xl sm:text-4xl lg:text-[2.6rem] font-bold text-plum-900 mb-6">
+        Stop wondering what to post next.
+      </h2>
+
+      <div class="space-y-4 text-base sm:text-lg text-slate-700 leading-relaxed mb-8">
+        <p>You already have a photograph of yourself.</p>
+        <p>Now imagine having 30 different creative directions to explore, with a matching caption and hashtag set for every one.</p>
+        <p>No need to keep starting from scratch.</p>
+        <p>No need to solve the photo idea, caption, and hashtags as three separate tasks.</p>
+        <p class="font-bold text-plum-900 text-lg sm:text-xl pt-2">
+          Start with one photo. Plan your next 30 Facebook fashion content ideas.
+        </p>
+        <p>
+          Get <strong class="text-plum-900">PhotoBloom 30™ for just ₹99</strong> and give your Facebook fashion content a fresh creative direction.
+        </p>
+      </div>
+
+      <div class="inline-block px-6 py-4 rounded-2xl bg-white border border-gold-400/60 shadow-sm mb-8">
+        <p class="font-serif text-lg sm:text-xl font-bold text-plum-900">
+          One photo. 30 concepts. 30 captions. 30 hashtag sets.
+        </p>
+      </div>
+
+      <div>
+        <a 
+          href="https://spm.graphy.com/products/PhotoBloom-30-30-Facebook-Fashion-Content-Ideas-6b171044ad86795b652f9813" 
+          target="_blank" 
+          rel="noopener noreferrer" 
+          class="inline-flex items-center justify-center gap-3 bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-base sm:text-lg px-9 py-4 rounded-2xl shadow-xl shadow-emerald-600/25 transition transform hover:-translate-y-0.5"
+        >
+          <span>GET PHOTO BLOOM 30™ — ₹99</span>
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-plum-950 text-white/70 py-10 px-4 sm:px-6 text-center text-xs sm:text-sm border-t border-white/10">
+    <div class="max-w-5xl mx-auto space-y-3">
+      <div class="font-serif italic text-xl text-white font-bold">
+        PhotoBloom <span class="text-gold-300 not-italic">30™</span>
+      </div>
+      <p>30 Distinct Photo Concepts • 30 Matching Facebook Captions • 30 Relevant Hashtag Sets</p>
+      <p class="text-white/50 text-xs max-w-xl mx-auto">
+        Disclaimer: PhotoBloom 30™ provides structured creative image-generation prompts, Facebook captions, and hashtag sets in your chosen language. Compatible AI image-generation access may be required separately; finished photographs are not included.
+      </p>
+      <p class="text-white/40 pt-2">© 2026 PhotoBloom 30™. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- 13. STICKY BOTTOM CONVERSION BAR (Appears after scrolling past Hero) -->
+  <div id="sticky-cta-bar" class="fixed bottom-0 inset-x-0 z-40 translate-y-full transition-transform duration-300 bg-plum-950/95 backdrop-blur-md border-t border-gold-400/30 py-3 px-4 shadow-2xl">
+    <div class="max-w-5xl mx-auto flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <img src="PhotoBloom 30 Fashion Content Box.png" alt="PhotoBloom 30™ Product Box" class="w-9 h-10 object-contain hidden sm:block" onerror="this.style.display='none'" />
+        <div>
+          <p class="text-white font-bold text-sm sm:text-base leading-tight">PhotoBloom 30™ <span class="text-gold-300 font-normal hidden md:inline">— 30 Concepts, Captions & Hashtags</span></p>
+          <p class="text-emerald-400 text-xs font-semibold">One-time purchase • Just ₹99</p>
+        </div>
+      </div>
+      <a 
+        href="https://spm.graphy.com/products/PhotoBloom-30-30-Facebook-Fashion-Content-Ideas-6b171044ad86795b652f9813" 
+        target="_blank" 
+        rel="noopener noreferrer" 
+        class="bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-xs sm:text-sm px-5 sm:px-6 py-2.5 sm:py-3 rounded-xl shadow-lg transition shrink-0 inline-flex items-center gap-1.5"
+      >
+        <span>GET PHOTO BLOOM 30™ — ₹99</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Interactive Scripts -->
+  <script>
+    // Safeguard handler for the uploaded 3D Product Box PNG
+    function handleBoxImageError(imgId, fallbackId) {
+      const imgEl = document.getElementById(imgId);
+      const fallbackEl = document.getElementById(fallbackId);
+      if (imgEl) imgEl.style.display = 'none';
+      if (fallbackEl) fallbackEl.classList.remove('hidden');
+    }
+
+    // Sample Look Data for Interactive Explorer
+    const sampleLooks = {
+      traditional: {
+        title: "Concept #01 — Traditional Elegance",
+        concept: "Editorial portrait of the reference woman draped in a rich crimson Banarasi silk saree with delicate gold zari border, soft jhumka earrings, warm golden-hour palace courtyard backdrop, gentle over-the-shoulder smile, 85mm shallow depth of field.",
+        caption: "There is a timeless grace in six yards of tradition. ✨ Whether it's a festive evening or a quiet celebration of heritage, a classic silk saree always tells its own story. Which colour saree is your all-time favourite? ❤️👇",
+        hashtags: "#SareeLove #IndianEthnicWear #TraditionalElegance #SareeStyle #IndianFashionCreator #FestiveLook #DesiAesthetic #SareeNotSorry"
+      },
+      contemporary: {
+        title: "Concept #08 — Contemporary Ethnic",
+        concept: "Modern chic portrait of the reference woman wearing an embroidered pastel kurta set with oxidized silver jewelry, standing near sleek heritage sandstone arches, natural soft daylight, confident poised posture, magazine editorial framing.",
+        caption: "Blending classic roots with a modern rhythm. 🌸 Effortless, comfortable, and styled for days when you want understated elegance to speak for itself. Ready for the week ahead! ✨",
+        hashtags: "#ContemporaryEthnic #KurtiStyle #ModernIndianWoman #EthnicChic #IndoWesternStyle #FashionInspirationIndia #OOTDIndia #StyleDiaries"
+      },
+      cafe: {
+        title: "Concept #15 — Café Lifestyle",
+        concept: "Candid lifestyle portrait of the reference woman seated by a sunlit artisanal café window, wearing a stylish tailored blazer over a classic top, holding a ceramic coffee cup, warm bokeh lights in background, relaxed natural expression.",
+        caption: "Good coffee, soft morning light, and a moment to pause between big plans. ☕✨ Sometimes the simplest outfits feel the most effortless. How are you spending your weekend?",
+        hashtags: "#CafeVibes #LifestylePortrait #WeekendMood #ChicStyle #EffortlessFashion #IndianLifestyleBlogger #EverydayElegance #CoffeeAndStyle"
+      },
+      outdoor: {
+        title: "Concept #24 — Outdoor Portrait",
+        concept: "Breezy outdoor fashion portrait of the reference woman walking along a blooming garden pathway during late afternoon sun, wearing a flowing floral midi dress, soft hair movement, sun-kissed natural glow, crisp editorial photography.",
+        caption: "Chasing golden light and fresh beginnings. 🌿☀️ Stepping outdoors always brings a new perspective—and a fresh burst of creative energy. Wishing you a bright and beautiful day ahead!",
+        hashtags: "#OutdoorPortrait #GoldenHourGlow #NaturalLightPhotography #FreshLook #FashionCreator #StyleInspo #BloomWhereYouArePlanted #PortraitMood"
+      }
+    };
+
+    function selectSampleLook(key) {
+      const data = sampleLooks[key];
+      if (!data) return;
+
+      // Update active button styling
+      document.querySelectorAll('[data-look-btn]').forEach(btn => {
+        if (btn.getAttribute('data-look-btn') === key) {
+          btn.className = 'tab-active px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer';
+        } else {
+          btn.className = 'bg-white text-plum-900 hover:bg-blush-200 px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer';
+        }
+      });
+
+      // Render 3-part sample card
+      const container = document.getElementById('sample-content-display');
+      container.innerHTML = `
+        <div class="bg-white rounded-2xl p-5 border border-blush-200 shadow-sm">
+          <div class="flex items-center gap-2 text-plum-800 font-bold text-xs uppercase tracking-wider mb-2">
+            <span class="w-2 h-2 rounded-full bg-plum-700"></span>
+            Photo Concept Prompt
+          </div>
+          <h5 class="font-serif font-bold text-plum-950 text-base mb-2">${data.title}</h5>
+          <p class="text-slate-600 text-sm leading-relaxed">${data.concept}</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-blush-200 shadow-sm">
+          <div class="flex items-center gap-2 text-magenta-600 font-bold text-xs uppercase tracking-wider mb-2">
+            <span class="w-2 h-2 rounded-full bg-magenta-600"></span>
+            Matching Facebook Caption
+          </div>
+          <p class="text-slate-800 text-sm leading-relaxed italic">"${data.caption}"</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-blush-200 shadow-sm">
+          <div class="flex items-center gap-2 text-emerald-600 font-bold text-xs uppercase tracking-wider mb-2">
+            <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+            Relevant Hashtag Set
+          </div>
+          <p class="text-plum-800 font-medium text-sm leading-relaxed">${data.hashtags}</p>
+        </div>
+      `;
+    }
+
+    // Language Switcher Preview Data
+    const langSamples = {
+      en: {
+        langLabel: "English",
+        concept: "Concept #04: Royal purple silk saree with antique gold jewellery in a heritage balcony setting.",
+        caption: "Draped in elegance, rooted in grace. ✨ Sometimes one timeless look is all you need to brighten your entire feed. 💜",
+        hashtags: "#SareeElegance #IndianFashion #EthnicVibes #StyleInspiration"
+      },
+      bn: {
+        langLabel: "Bengali (বাংলা)",
+        concept: "কনসেপ্ট #০৪: ঐতিহ্যবাহী বারান্দায় রাজকীয় বেগুনি সিল্ক শাড়ি ও অ্যান্টিক সোনার গয়নায় মার্জিত পোর্ট্রেট।",
+        caption: "বাঙালিয়ানার সাজে এক স্নিগ্ধ বিকেল। ✨ শাড়ির প্রতিটি ভাঁজে মিশে থাকে আমাদের নিজস্ব ঐতিহ্য ও ভালোবাসা। 💜",
+        hashtags: "#বাঙালিয়ানা #শাড়ি #SareeLove #BengaliFashion #EthnicWear"
+      },
+      hi: {
+        langLabel: "Hindi (हिन्दी)",
+        concept: "कॉन्सेप्ट #04: हेरिटेज बालकनी में रॉयल पर्पल सिल्क साड़ी और पारंपरिक ज्वेलरी के साथ एलिगेंट पोर्ट्रेट।",
+        caption: "सादगी और परंपरा का एक खूबसूरत संगम। ✨ जब आपका अंदाज़ खुद आपकी पहचान बन जाए। 💜",
+        hashtags: "#साड़ी #भारतीयपरिधान #SareeStyle #IndianFashion #DesiLook"
+      }
+    };
+
+    function switchLangPreview(lang) {
+      const item = langSamples[lang];
+      if (!item) return;
+
+      ['en', 'bn', 'hi'].forEach(code => {
+        const btn = document.getElementById('lang-btn-' + code);
+        if (code === lang) {
+          btn.className = 'tab-active py-2 px-3 rounded-xl text-xs font-bold transition cursor-pointer';
+        } else {
+          btn.className = 'bg-blush-100 text-plum-900 hover:bg-blush-200 py-2 px-3 rounded-xl text-xs font-bold transition cursor-pointer';
+        }
+      });
+
+      document.getElementById('lang-preview-box').innerHTML = `
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-plum-700">Photo Concept (${item.langLabel})</span>
+          <p class="text-sm text-slate-700 mt-1">${item.concept}</p>
+        </div>
+        <div class="pt-2 border-t border-blush-200">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-magenta-600">Facebook Caption</span>
+          <p class="text-sm text-plum-950 font-medium mt-1">${item.caption}</p>
+        </div>
+        <div class="pt-2 border-t border-blush-200">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-600">Hashtag Set</span>
+          <p class="text-xs text-plum-800 font-semibold mt-1">${item.hashtags}</p>
+        </div>
+      `;
+    }
+
+    // Sticky Bottom Bar Visibility on Scroll
+    const stickyBar = document.getElementById('sticky-cta-bar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 650) {
+        stickyBar.classList.remove('translate-y-full');
+      } else {
+        stickyBar.classList.add('translate-y-full');
+      }
+    });
+
+    // Initialize Interactive Previews on Load
+    window.addEventListener('DOMContentLoaded', () => {
+      selectSampleLook('traditional');
+      switchLangPreview('en');
+    });
+  </script>
+</body>
+</html>
